@@ -1,8 +1,8 @@
 # Turkey Run: Thanksgiving Escape
 
 [![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-[![make.fun · rank](https://make.fun/badge/rank/turkey-run-game-01/jkai7339.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
-[![make.fun · reward](https://make.fun/badge/reward/turkey-run-game-01/jkai7339.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/jkai7339/turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/jkai7339/turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A turkey escape game: the farmer wants you for Thanksgiving dinner, the oven is already hot, and the carving knives are out. Run 1000 metres from the farmyard, through the kitchen, and out the window — dodging fences, hay bales, pumpkins, pots, the oven and the falling carving knives, while the farmer chases, searches and corners you. Hide in the haystacks, grab the corn, and don't get caught.
 
